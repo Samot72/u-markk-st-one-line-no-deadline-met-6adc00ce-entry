@@ -18,7 +18,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 
 const LINE =
-  "I finished it on time — in a timezone that no longer exists.";
+  "I finished it on time — in a timezone that no longer exists, so technically I'm early.";
 
 const GATE_MIN = 1;
 const GATE_MAX = 200;
